@@ -1,0 +1,90 @@
+{
+  "pos_metrics": {
+    "monthly_observed": {
+      "2026-10": {
+        "operating_days": 23,
+        "has_partial_day": false,
+        "orders": 1109,
+        "net_revenue_vnd": 181094029.0,
+        "cogs_vnd": 144927488.0,
+        "gross_profit_vnd": 36166541.0,
+        "gross_margin_pct": 19.97
+      },
+      "2026-11": {
+        "operating_days": 30,
+        "has_partial_day": false,
+        "orders": 862,
+        "net_revenue_vnd": 110509360.0,
+        "cogs_vnd": 81325700.0,
+        "gross_profit_vnd": 29183660.0,
+        "gross_margin_pct": 26.41
+      }
+    },
+    "steady_state_30d": {
+      "full_days_used": 53,
+      "avg_daily_net_revenue_vnd": 5501950.74,
+      "avg_daily_gross_profit_vnd": 1233022.66,
+      "avg_gross_margin_ratio": 0.224106,
+      "avg_gross_margin_pct": 22.41,
+      "projected_30d_net_revenue_vnd": 165058522.08,
+      "projected_30d_gross_profit_vnd": 36990679.81
+    }
+  },
+  "breakeven_scenarios": {
+    "cash_oct_actual_23d_excl_setup": {
+      "fixed_cost_F_vnd": 16802152.0,
+      "software_cost_A_vnd": 0.0,
+      "total_fixed_F_plus_A_vnd": 16802152.0,
+      "contribution_margin_used_vnd": 36166541.0,
+      "cm_basis": "Observed Oct 2026 (23 days)",
+      "operating_profit_vnd": 19364389.0,
+      "breakeven_monthly_revenue_vnd": 74974128.31,
+      "breakeven_daily_revenue_vnd": 2499137.61,
+      "note": "Actual cash fixed outflow for 23 operating days in Oct 2026 (excludes 1,269,231 VND one-off setup)"
+    },
+    "cash_steady_state_30d": {
+      "fixed_cost_F_vnd": 20138261.0,
+      "software_cost_A_vnd": 0.0,
+      "total_fixed_F_plus_A_vnd": 20138261.0,
+      "contribution_margin_used_vnd": 36990679.81,
+      "cm_basis": "30-day Run-rate (53 full days)",
+      "operating_profit_vnd": 16852418.81,
+      "breakeven_monthly_revenue_vnd": 89860427.65,
+      "breakeven_daily_revenue_vnd": 2995347.59,
+      "note": "Owner-occupied premises (0 VND cash rent); 30-day steady-state payroll + utilities"
+    },
+    "economic_low_opp_rent_10m": {
+      "fixed_cost_F_vnd": 30138261.0,
+      "software_cost_A_vnd": 0.0,
+      "total_fixed_F_plus_A_vnd": 30138261.0,
+      "contribution_margin_used_vnd": 36990679.81,
+      "cm_basis": "30-day Run-rate (53 full days)",
+      "operating_profit_vnd": 6852418.81,
+      "breakeven_monthly_revenue_vnd": 134482169.15,
+      "breakeven_daily_revenue_vnd": 4482738.97,
+      "note": "Includes 10M VND/month market rental opportunity cost (low-season floor)"
+    },
+    "economic_mid_opp_rent_12_5m": {
+      "fixed_cost_F_vnd": 32638261.0,
+      "software_cost_A_vnd": 0.0,
+      "total_fixed_F_plus_A_vnd": 32638261.0,
+      "contribution_margin_used_vnd": 36990679.81,
+      "cm_basis": "30-day Run-rate (53 full days)",
+      "operating_profit_vnd": 4352418.81,
+      "breakeven_monthly_revenue_vnd": 145637604.53,
+      "breakeven_daily_revenue_vnd": 4854586.82,
+      "note": "Includes 12.5M VND/month midpoint market rental opportunity cost"
+    },
+    "economic_high_opp_rent_15m": {
+      "fixed_cost_F_vnd": 35138261.0,
+      "software_cost_A_vnd": 0.0,
+      "total_fixed_F_plus_A_vnd": 35138261.0,
+      "contribution_margin_used_vnd": 36990679.81,
+      "cm_basis": "30-day Run-rate (53 full days)",
+      "operating_profit_vnd": 1852418.81,
+      "breakeven_monthly_revenue_vnd": 156793039.9,
+      "breakeven_daily_revenue_vnd": 5226434.66,
+      "note": "Includes 15M VND/month market rental opportunity cost (upper bound confirmed by owner)"
+    }
+  }
+}

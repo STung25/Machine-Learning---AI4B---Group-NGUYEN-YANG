@@ -1,0 +1,93 @@
+scope,antecedents,consequents,train_baskets,train_support,train_confidence,train_lift,train_bundle_unit_gp_vnd,train_consequent_unit_gp_vnd,test_baskets,test_antecedent_orders,test_both_orders,test_confidence,test_lift
+All_Orders_SKU,Boneless Chicken Feet Alaco Flavor Mask Salt Scent Flavor Hongkong 26g,Boneless Chicken Feet Alaco Original Flavor 26g,1472,0.0041,0.75,138.0,6675.0,3475.0,486,5,2,0.4,24.3
+All_Orders_SKU,Boneless Chicken Feet Alaco Original Flavor 26g,Boneless Chicken Feet Alaco Flavor Mask Salt Scent Flavor Hongkong 26g,1472,0.0041,0.75,138.0,6675.0,3200.0,486,8,2,0.25,24.3
+All_Orders_SKU,Fruit Jelly Drink Grape Scent 100g,Fruit Jelly Drink Peach Scent 100g,1472,0.0054,0.8,90.5846,3138.0,1538.0,486,3,2,0.6667,40.5
+All_Orders_SKU,Fruit Jelly Drink Peach Scent 100g,Fruit Jelly Drink Grape Scent 100g,1472,0.0054,0.6154,90.5846,3138.0,1600.0,486,8,2,0.25,40.5
+All_Orders_SKU,Soft Yogurt Ice Cream Mer Cheese 40g,Soft Yogurt Ice Cream Mer Cheese PBT,1472,0.0048,0.6364,44.6061,5980.0,2574.0,486,8,3,0.375,30.375
+All_Orders_SKU,Soft Yogurt Ice Cream Mer Cheese PBT,Soft Yogurt Ice Cream Mer Cheese 40g,1472,0.0048,0.3333,44.6061,5980.0,3406.0,486,6,3,0.5,30.375
+All_Orders_SKU,Drink Fanta 160ml (Grape Flavor),Drink Fanta 160ml (Orange Flavor),1472,0.0088,0.619,43.3923,13371.0,6876.0,486,1,0,0.0,0.0
+All_Orders_SKU,Drink Fanta 160ml (Orange Flavor),Drink Fanta 160ml (Grape Flavor),1472,0.0088,0.619,43.3923,13371.0,6495.0,486,1,0,0.0,0.0
+All_Orders_SKU,Soft Drink 7Up Sleek Can 320ml,Soft Drink Coca Cola Can 320ml,1472,0.0041,0.375,16.2353,6517.0,3100.0,486,4,0,0.0,0.0
+All_Orders_SKU,Soft Drink Coca Cola Light Can 320ml,Soft Drink Coca Cola Zero Sugar Can 320ml,1472,0.0041,0.3,9.8133,6674.0,3100.0,486,0,0,,
+Russian_Segment_SKU,Boneless Chicken Feet Alaco Flavor Mask Salt Scent Flavor Hongkong 26g,Boneless Chicken Feet Alaco Original Flavor 26g,1117,0.0054,0.8571,119.6786,6675.0,3475.0,257,1,0,0.0,0.0
+Russian_Segment_SKU,Boneless Chicken Feet Alaco Original Flavor 26g,Boneless Chicken Feet Alaco Flavor Mask Salt Scent Flavor Hongkong 26g,1117,0.0054,0.75,119.6786,6675.0,3200.0,257,1,0,0.0,0.0
+Russian_Segment_SKU,Drink Fanta 160ml (Orange Flavor),Drink Fanta 160ml (Grape Flavor),1117,0.0081,0.5625,36.9596,13371.0,6495.0,257,1,0,0.0,
+Russian_Segment_SKU,Drink Fanta 160ml (Grape Flavor),Drink Fanta 160ml (Orange Flavor),1117,0.0081,0.5294,36.9596,13371.0,6876.0,257,0,0,,
+Russian_Segment_SKU,Soft Yogurt Ice Cream Mer Cheese 40g,Soft Yogurt Ice Cream Mer Cheese PBT,1117,0.0063,0.6364,33.8485,5980.0,2574.0,257,3,1,0.3333,28.5556
+Russian_Segment_SKU,Soft Yogurt Ice Cream Mer Cheese PBT,Soft Yogurt Ice Cream Mer Cheese 40g,1117,0.0063,0.3333,33.8485,5980.0,3406.0,257,3,1,0.3333,28.5556
+All_Orders_Category,Other / General + Personal Care & Health,Household & Kitchenware,1472,0.0346,0.6538,3.1556,40493.0,11485.0,486,19,3,0.1579,1.5661
+All_Orders_Category,Household & Kitchenware + Instant Food & Groceries,Other / General,1472,0.0204,0.3846,2.845,40936.0,10390.0,486,12,2,0.1667,1.209
+All_Orders_Category,Instant Food & Groceries + Personal Care & Health,Household & Kitchenware,1472,0.034,0.5814,2.8059,49163.0,11485.0,486,15,6,0.4,3.9673
+All_Orders_Category,Household & Kitchenware + Instant Food & Groceries,Personal Care & Health,1472,0.034,0.641,2.6883,49163.0,18618.0,486,12,6,0.5,3.0
+All_Orders_Category,Instant Food & Groceries + Personal Care & Health,Other / General,1472,0.0211,0.3605,2.6664,48069.0,10390.0,486,15,3,0.2,1.4507
+All_Orders_Category,Personal Care & Health + Soft Drinks & Energy,Household & Kitchenware,1472,0.0251,0.5362,2.588,34921.0,11485.0,486,11,3,0.2727,2.705
+All_Orders_Category,Household & Kitchenware + Other / General,Personal Care & Health,1472,0.0346,0.6,2.5162,40493.0,18618.0,486,10,3,0.3,1.8
+All_Orders_Category,Household & Kitchenware + Personal Care & Health,Other / General,1472,0.0346,0.3377,2.4983,40493.0,10390.0,486,19,3,0.1579,1.1453
+All_Orders_Category,Other / General,Household & Kitchenware + Personal Care & Health,1472,0.0346,0.2563,2.4983,40493.0,30103.0,486,67,3,0.0448,1.1453
+All_Orders_Category,Instant Food & Groceries + Other / General,Household & Kitchenware,1472,0.0204,0.5085,2.454,40936.0,11485.0,486,11,2,0.1818,1.8033
+All_Orders_Category,Other / General + Personal Care & Health,Instant Food & Groceries,1472,0.0211,0.3974,2.4175,48069.0,19061.0,486,19,3,0.1579,1.0512
+All_Orders_Category,Household & Kitchenware + Soft Drinks & Energy,Personal Care & Health,1472,0.0251,0.5606,2.351,34921.0,18618.0,486,8,3,0.375,2.25
+All_Orders_Category,Personal Care & Health + Snacks & Confectionery,Instant Food & Groceries,1472,0.0211,0.369,2.2448,45153.0,19061.0,486,21,6,0.2857,1.9022
+All_Orders_Category,Instant Food & Groceries + Other / General,Personal Care & Health,1472,0.0211,0.5254,2.2035,48069.0,18618.0,486,11,3,0.2727,1.6364
+All_Orders_Category,Household & Kitchenware + Other / General,Instant Food & Groceries,1472,0.0204,0.3529,2.1468,40936.0,19061.0,486,10,2,0.2,1.3315
+All_Orders_Category,Household & Kitchenware,Personal Care & Health,1472,0.1026,0.4951,2.0762,30103.0,18618.0,486,49,19,0.3878,2.3265
+All_Orders_Category,Personal Care & Health,Household & Kitchenware,1472,0.1026,0.4302,2.0762,30103.0,11485.0,486,81,19,0.2346,2.3265
+All_Orders_Category,Other / General,Household & Kitchenware,1472,0.0577,0.4271,2.0615,21875.0,11485.0,486,67,10,0.1493,1.4804
+All_Orders_Category,Household & Kitchenware,Other / General,1472,0.0577,0.2787,2.0615,21875.0,10390.0,486,49,10,0.2041,1.4804
+All_Orders_Category,Household & Kitchenware + Personal Care & Health,Instant Food & Groceries,1472,0.034,0.3311,2.0141,49163.0,19061.0,486,19,6,0.3158,2.1024
+All_Orders_Category,Instant Food & Groceries,Household & Kitchenware + Personal Care & Health,1472,0.034,0.2066,2.0141,49163.0,30103.0,486,73,6,0.0822,2.1024
+All_Orders_Category,Personal Care & Health + Snacks & Confectionery,Household & Kitchenware,1472,0.0238,0.4167,2.0109,37577.0,11485.0,486,21,7,0.3333,3.3061
+All_Orders_Category,Household & Kitchenware + Snacks & Confectionery,Personal Care & Health,1472,0.0238,0.473,1.9835,37577.0,18618.0,486,17,7,0.4118,2.4706
+All_Orders_Category,Other / General,Instant Food & Groceries,1472,0.0401,0.2965,1.8034,29451.0,19061.0,486,67,11,0.1642,1.093
+All_Orders_Category,Instant Food & Groceries,Other / General,1472,0.0401,0.2438,1.8034,29451.0,10390.0,486,73,11,0.1507,1.093
+All_Orders_Category,Instant Food & Groceries + Snacks & Confectionery,Personal Care & Health,1472,0.0211,0.4133,1.7334,45153.0,18618.0,486,18,6,0.3333,2.0
+All_Orders_Category,Other / General,Personal Care & Health,1472,0.053,0.392,1.6438,29008.0,18618.0,486,67,19,0.2836,1.7015
+All_Orders_Category,Personal Care & Health,Other / General,1472,0.053,0.2222,1.6438,29008.0,10390.0,486,81,19,0.2346,1.7015
+All_Orders_Category,Instant Food & Groceries,Household & Kitchenware,1472,0.053,0.3223,1.5556,30546.0,11485.0,486,73,12,0.1644,1.6304
+All_Orders_Category,Household & Kitchenware,Instant Food & Groceries,1472,0.053,0.2557,1.5556,30546.0,19061.0,486,49,12,0.2449,1.6304
+All_Orders_Category,Instant Food & Groceries,Personal Care & Health,1472,0.0584,0.3554,1.4903,37679.0,18618.0,486,73,15,0.2055,1.2329
+All_Orders_Category,Personal Care & Health,Instant Food & Groceries,1472,0.0584,0.245,1.4903,37679.0,19061.0,486,81,15,0.1852,1.2329
+All_Orders_Category,Instant Food & Groceries + Personal Care & Health,Snacks & Confectionery,1472,0.0211,0.3605,1.2226,45153.0,7475.0,486,15,6,0.4,1.3224
+All_Orders_Category,Ice Cream & Dairy,Snacks & Confectionery,1472,0.0476,0.3398,1.1525,12561.0,7475.0,486,78,25,0.3205,1.0597
+Russian_Segment_Category,Other / General + Personal Care & Health,Household & Kitchenware,1117,0.0376,0.6562,3.2435,40493.0,11485.0,257,10,1,0.1,1.6063
+Russian_Segment_Category,Household & Kitchenware + Instant Food & Groceries,Other / General,1117,0.0242,0.4426,3.1292,40936.0,10390.0,257,3,1,0.3333,2.596
+Russian_Segment_Category,Instant Food & Groceries + Personal Care & Health,Other / General,1117,0.0251,0.4058,2.8688,48069.0,10390.0,257,7,3,0.4286,3.3377
+Russian_Segment_Category,Household & Kitchenware + Personal Care & Health,Other / General,1117,0.0376,0.3889,2.7493,40493.0,10390.0,257,4,1,0.25,1.947
+Russian_Segment_Category,Other / General,Household & Kitchenware + Personal Care & Health,1117,0.0376,0.2658,2.7493,40493.0,30103.0,257,33,1,0.0303,1.947
+Russian_Segment_Category,Instant Food & Groceries + Personal Care & Health,Household & Kitchenware,1117,0.034,0.5507,2.7219,49163.0,11485.0,257,7,1,0.1429,2.2946
+Russian_Segment_Category,Household & Kitchenware + Instant Food & Groceries,Personal Care & Health,1117,0.034,0.623,2.7075,49163.0,18618.0,257,3,1,0.3333,3.0595
+Russian_Segment_Category,Instant Food & Groceries + Other / General,Household & Kitchenware,1117,0.0242,0.54,2.6689,40936.0,11485.0,257,8,1,0.125,2.0078
+Russian_Segment_Category,Other / General + Snacks & Confectionery,Instant Food & Groceries,1117,0.0224,0.4386,2.6059,36926.0,19061.0,257,10,3,0.3,2.2676
+Russian_Segment_Category,Other / General + Personal Care & Health,Instant Food & Groceries,1117,0.0251,0.4375,2.5994,48069.0,19061.0,257,10,3,0.3,2.2676
+Russian_Segment_Category,Household & Kitchenware + Other / General,Personal Care & Health,1117,0.0376,0.5915,2.5711,40493.0,18618.0,257,4,1,0.25,2.2946
+Russian_Segment_Category,Instant Food & Groceries + Snacks & Confectionery,Other / General,1117,0.0224,0.3623,2.5615,36926.0,10390.0,257,7,3,0.4286,3.3377
+Russian_Segment_Category,Instant Food & Groceries + Other / General,Personal Care & Health,1117,0.0251,0.56,2.4339,48069.0,18618.0,257,8,3,0.375,3.442
+Russian_Segment_Category,Personal Care & Health + Soft Drinks & Energy,Household & Kitchenware,1117,0.0242,0.4909,2.4263,34921.0,11485.0,257,4,1,0.25,4.0156
+Russian_Segment_Category,Household & Kitchenware + Soft Drinks & Energy,Personal Care & Health,1117,0.0242,0.551,2.3949,34921.0,18618.0,257,5,1,0.2,1.8357
+Russian_Segment_Category,Personal Care & Health + Snacks & Confectionery,Instant Food & Groceries,1117,0.0269,0.3947,2.3453,45153.0,19061.0,257,8,3,0.375,2.8346
+Russian_Segment_Category,Household & Kitchenware + Other / General,Instant Food & Groceries,1117,0.0242,0.3803,2.2594,40936.0,19061.0,257,4,1,0.25,1.8897
+Russian_Segment_Category,Other / General,Household & Kitchenware,1117,0.0636,0.4494,2.221,21875.0,11485.0,257,33,4,0.1212,1.947
+Russian_Segment_Category,Household & Kitchenware,Other / General,1117,0.0636,0.3142,2.221,21875.0,10390.0,257,16,4,0.25,1.947
+Russian_Segment_Category,Personal Care & Health + Snacks & Confectionery,Other / General,1117,0.0206,0.3026,2.1395,36483.0,10390.0,257,8,4,0.5,3.8939
+Russian_Segment_Category,Household & Kitchenware + Personal Care & Health,Instant Food & Groceries,1117,0.034,0.3519,2.0905,49163.0,19061.0,257,4,1,0.25,1.8897
+Russian_Segment_Category,Instant Food & Groceries,Household & Kitchenware + Personal Care & Health,1117,0.034,0.2021,2.0905,49163.0,30103.0,257,34,1,0.0294,1.8897
+Russian_Segment_Category,Personal Care & Health + Snacks & Confectionery,Household & Kitchenware,1117,0.0286,0.4211,2.081,37577.0,11485.0,257,8,1,0.125,2.0078
+Russian_Segment_Category,Household & Kitchenware,Personal Care & Health,1117,0.0967,0.4779,2.077,30103.0,18618.0,257,16,4,0.25,2.2946
+Russian_Segment_Category,Personal Care & Health,Household & Kitchenware,1117,0.0967,0.4202,2.077,30103.0,11485.0,257,28,4,0.1429,2.2946
+Russian_Segment_Category,Household & Kitchenware + Snacks & Confectionery,Personal Care & Health,1117,0.0286,0.4706,2.0453,37577.0,18618.0,257,2,1,0.5,4.5893
+Russian_Segment_Category,Household & Kitchenware + Snacks & Confectionery,Instant Food & Groceries,1117,0.0206,0.3382,2.0096,38020.0,19061.0,257,2,0,0.0,0.0
+Russian_Segment_Category,Instant Food & Groceries + Snacks & Confectionery,Personal Care & Health,1117,0.0269,0.4348,1.8897,45153.0,18618.0,257,7,3,0.4286,3.9337
+Russian_Segment_Category,Other / General,Instant Food & Groceries,1117,0.0448,0.3165,1.8802,29451.0,19061.0,257,33,8,0.2424,1.8324
+Russian_Segment_Category,Instant Food & Groceries,Other / General,1117,0.0448,0.266,1.8802,29451.0,10390.0,257,34,8,0.2353,1.8324
+Russian_Segment_Category,Other / General,Personal Care & Health,1117,0.0573,0.4051,1.7605,29008.0,18618.0,257,33,10,0.303,2.7814
+Russian_Segment_Category,Personal Care & Health,Other / General,1117,0.0573,0.249,1.7605,29008.0,10390.0,257,28,10,0.3571,2.7814
+Russian_Segment_Category,Other / General + Snacks & Confectionery,Personal Care & Health,1117,0.0206,0.4035,1.7538,36483.0,18618.0,257,10,4,0.4,3.6714
+Russian_Segment_Category,Instant Food & Groceries + Snacks & Confectionery,Household & Kitchenware,1117,0.0206,0.3333,1.6475,38020.0,11485.0,257,7,0,0.0,0.0
+Russian_Segment_Category,Instant Food & Groceries,Household & Kitchenware,1117,0.0546,0.3245,1.6037,30546.0,11485.0,257,34,3,0.0882,1.4173
+Russian_Segment_Category,Household & Kitchenware,Instant Food & Groceries,1117,0.0546,0.2699,1.6037,30546.0,19061.0,257,16,3,0.1875,1.4173
+Russian_Segment_Category,Instant Food & Groceries,Personal Care & Health,1117,0.0618,0.367,1.5952,37679.0,18618.0,257,34,7,0.2059,1.8897
+Russian_Segment_Category,Personal Care & Health,Instant Food & Groceries,1117,0.0618,0.2685,1.5952,37679.0,19061.0,257,28,7,0.25,1.8897
+Russian_Segment_Category,Instant Food & Groceries + Other / General,Snacks & Confectionery,1117,0.0224,0.5,1.3893,36926.0,7475.0,257,8,3,0.375,1.3768
+Russian_Segment_Category,Instant Food & Groceries + Personal Care & Health,Snacks & Confectionery,1117,0.0269,0.4348,1.2081,45153.0,7475.0,257,7,3,0.4286,1.5735
+Russian_Segment_Category,Instant Food & Groceries + Soft Drinks & Energy,Snacks & Confectionery,1117,0.0206,0.434,1.2058,31354.0,7475.0,257,5,1,0.2,0.7343
+Russian_Segment_Category,Ice Cream & Dairy + Soft Drinks & Energy,Snacks & Confectionery,1117,0.0224,0.431,1.1977,17380.0,7475.0,257,9,2,0.2222,0.8159
