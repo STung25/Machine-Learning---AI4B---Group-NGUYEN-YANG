@@ -21,7 +21,7 @@ import pandas as pd
 
 from vn_en_dict import translate_product_name
 
-RAW_PATH = Path("data/raw/Konni39_SAPO_1xlsx.xlsx")
+RAW_PATH = Path("data/raw/Konni39-SAPO-2026.12.01.xlsx")
 COST_PATH = Path("data/raw/Product import price - khuyen mai gia von 0.csv")
 CLEAN_DIR = Path("data/clean")
 CLEAN_LINE_PATH = CLEAN_DIR / "sapo_clean.csv"
@@ -208,6 +208,7 @@ def merge_cost_file(df: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, int | flo
         "observed_zero_lines": int(promo_zero_mask.sum()),
         "estimated_lines": int(unmatched_mask.sum()),
         "neg_margin_lines": int((df["line_gross_profit_vnd"] < 0).sum()),
+        "cost_gt_price_lines": int((df["unit_cost_vnd"] > df["unit_price_vnd"]).sum()),
     }
     return df, stats
 
@@ -271,27 +272,36 @@ def main() -> None:
     df["is_weekend"] = df["order_datetime"].dt.dayofweek >= 5
     df["is_late_night"] = df["order_hour"] >= 21
 
-    max_date = df["order_date"].max()
-    df["is_partial_day"] = df["order_date"] == max_date
+    max_dt = df["order_datetime"].max()
+    df["is_partial_day"] = (df["order_date"] == max_dt.date()) & (max_dt.hour < 19)
 
-    # 5. Granularity fix: line-level revenue vs order-level total
+    # 5. Granularity fix: line-level revenue vs order-level total (with exact 0-VND residual reconciliation)
     df["line_gross_vnd"] = df["unit_price_vnd"] * df["quantity"]
     order_gross_sum = df.groupby("order_id")["line_gross_vnd"].transform("sum")
-    df["line_net_vnd"] = (df["line_gross_vnd"] / order_gross_sum) * df["order_total_vnd"]
-    df["line_net_vnd"] = df["line_net_vnd"].round(0).astype(int)
+    df["line_net_vnd"] = ((df["line_gross_vnd"] / order_gross_sum) * df["order_total_vnd"]).round(0).astype(int)
+    order_net_diff = df["order_total_vnd"] - df.groupby("order_id")["line_net_vnd"].transform("sum")
+    largest_line_idx = df.groupby("order_id")["line_gross_vnd"].idxmax()
+    df.loc[largest_line_idx, "line_net_vnd"] += order_net_diff.loc[largest_line_idx]
 
     # 6. Product enrichment & SAPO cost merge (before stripping default-variant suffix)
-    # NOTE (Anti-Leakage for ML Part 2): merge_cost_file imputes 21 missing-SKU lines via category median
+    # NOTE (Anti-Leakage for ML Part 2): merge_cost_file imputes missing-SKU lines via category median
     # for descriptive EDA only. Any supervised ML pipeline MUST split chronologically first and re-impute on Train only.
     df["category_en"] = df["product_name_vi"].apply(classify_category)
     df["sku"] = df["sku"].fillna("MISSING_SKU").astype(str)
-    df["staff_name"] = df["staff_name"].fillna("Unknown").astype(str)
+    staff_raw = df["staff_name"].fillna("Unknown").astype(str)
+    unique_staff = sorted(s for s in staff_raw.unique() if s != "Unknown")
+    staff_id_map = {name: f"Staff_{i + 1:02d}" for i, name in enumerate(unique_staff)}
+    staff_id_map["Unknown"] = "Unknown"
+    df["staff_name"] = staff_raw.map(staff_id_map)
     df, cost_stats = merge_cost_file(df)
 
-    # Normalize 16 products split by SAPO default variant suffix ' - Phiên bản gốc' (987 -> 971 canonical SKUs)
+    # Normalize products split by SAPO default variant suffix ' - Phiên bản gốc'
+    pre_norm_products = int(df["product_name_vi"].nunique())
     df["product_name_vi"] = df["product_name_vi"].apply(
         lambda s: re.sub(r"\s*-\s*Phiên bản gốc$", "", str(s), flags=re.IGNORECASE).strip()
     )
+    post_norm_products = int(df["product_name_vi"].nunique())
+    merged_variant_count = pre_norm_products - post_norm_products
     df["product_name_en"] = df["product_name_vi"].apply(translate_product_name)
 
     # 7. Customer segmentation (100% Observed from POS staff notes; unannotated = Unspecified)
@@ -363,6 +373,11 @@ def main() -> None:
         f"{cost_stats['estimated_lines']:,} Estimated via category median margin."
     )
 
+    last_day_note = (
+        f"note `{max_dt.date()}` is a **partial day** ending at {max_dt.strftime('%H:%M')}"
+        if max_dt.hour < 19
+        else f"latest day `{max_dt.date()}` runs through {max_dt.strftime('%H:%M')}"
+    )
     report = f"""# DATA QUALITY & CLEANING REPORT — Konni39 Nha Trang SAPO POS
 **Generated:** {pd.Timestamp.now().strftime('%Y-%m-%d %H:%M')}  
 **Raw Sales File:** `{RAW_PATH.as_posix()}` (sheet `Orders`, header at Excel row 5)  
@@ -373,7 +388,7 @@ def main() -> None:
 
 ## 1. Dataset Card & Granularity
 * **Granularity:** 1 row in `sapo_clean.csv` = **1 product line item inside an order**; 1 row in `sapo_orders_summary.csv` = **1 unique customer order**.
-* **Time Period Covered:** `{df['order_datetime'].min()}` to `{df['order_datetime'].max()}` ({df['order_date'].nunique()} days; note `{max_date}` is a **partial day** ending at 16:44).
+* **Time Period Covered:** `{df['order_datetime'].min()}` to `{df['order_datetime'].max()}` ({df['order_date'].nunique()} days; {last_day_note}).
 * **Volume & Profit Summary:**
   * Raw line rows (after skipping 4 export metadata rows): **{raw_rows:,}**
   * Clean line rows: **{len(df):,}** ({raw_rows - len(df)} rows removed by documented rules)
@@ -396,11 +411,11 @@ def main() -> None:
 | **Validity (Quantity)** | Voided/zero-quantity item lines (`quantity <= 0`) | {qty_le_zero} | Excluded lines with `quantity <= 0`. |
 | **Validity (Price)** | Zero-price promotional/gift lines (`unit_price <= 0`) | {price_le_zero} | Excluded zero-price lines from paid revenue analysis. |
 | **Validity (Order Total)** | Completed orders with `order_total_vnd <= 0` ({zero_total_orders} orders) | {zero_total_lines} | Excluded zero-total complimentary/voided orders so `line_net_vnd > 0` for all clean rows. |
-| **Validity (Outliers)** | POS entry typos with `unit_price < 1,000 VND` (`2` lines) & `unit_cost > unit_price` (`{cost_stats['neg_margin_lines']}` lines, e.g., pack vs. box cost) | {low_price_anomalies + cost_stats['neg_margin_lines']} | Retained & flagged in audit for transparency. |
+| **Validity (Outliers)** | POS entry typos with `unit_price < 1,000 VND` (`{low_price_anomalies}` lines), `unit_cost > unit_price` (`{cost_stats['cost_gt_price_lines']}` lines), & negative-margin lines (`{cost_stats['neg_margin_lines']}` lines incl. discounts) | {low_price_anomalies + cost_stats['neg_margin_lines']} | Retained & flagged in audit for transparency. |
 | **Completeness** | Missing `Mã SKU` ({missing_sku}), missing `Nhân viên` ({missing_staff}), unmatched cost ({cost_stats['estimated_lines']}) | {missing_sku + missing_staff} | Imputed `"MISSING_SKU"` / `"Unknown"`. {cost_note} |
-| **Accuracy / Granularity** | Order-level `Tổng tiền` repeated on every line of multi-item orders | All multi-item orders | Computed proportional `line_net_vnd` per item so `SUM(line_net_vnd) == SUM(order_total_vnd)`. |
-| **Consistency** | 16 products split by SAPO suffix `- Phiên bản gốc` (`987 -> 971` SKUs) & unstandardized staff notes | 16 SKUs | Merged split variant names into 971 canonical SKUs, grouped into 8 categories, and standardized `customer_segment`. |
-| **Timeliness** | Final day `{max_date}` ends at 16:44 (incomplete day) | 1 day | Added `is_partial_day = True` flag to prevent fake drop-off charts. |
+| **Accuracy / Granularity** | Order-level `Tổng tiền` repeated on every line of multi-item orders | All multi-item orders | Computed proportional `line_net_vnd` with 0-VND order reconciliation so `SUM(line_net_vnd) == SUM(order_total_vnd)`. |
+| **Consistency** | {merged_variant_count} product names merged after stripping SAPO suffix `- Phiên bản gốc` (`{pre_norm_products} -> {post_norm_products}` unique names) & unstandardized staff notes | {merged_variant_count} | Merged split variant names into {post_norm_products} canonical products, grouped into 8 categories, and standardized `customer_segment`. |
+| **Timeliness** | Final day `{max_dt.date()}` ends at {max_dt.strftime('%H:%M')} ({'incomplete day' if max_dt.hour < 19 else 'full closing day'}) | {'1 day' if max_dt.hour < 19 else '0 partial days'} | {'Added `is_partial_day = True` flag to prevent fake drop-off charts.' if max_dt.hour < 19 else 'All days retained (`is_partial_day = False`).'} |
 
 ---
 
