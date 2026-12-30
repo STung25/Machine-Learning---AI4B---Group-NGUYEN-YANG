@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "store": "Konni.39 Mini-Mart, Phuoc Long Ward, Nha Trang",
+    "currency": "VND",
+    "locked_date": "2026-12-28"
+  },
+  "constraints": {
+    "CAP_FRIDGE_SLOTS": {
+      "value": 2,
+      "unit": "SKU slots",
+      "status": "Observed_Owner_Cap",
+      "description": "Available chilled fridge (2-8C) slots reserved for trial items"
+    },
+    "CAP_AC_SLOTS": {
+      "value": 2,
+      "unit": "SKU slots",
+      "status": "Observed_Owner_Cap",
+      "description": "Available air-conditioned shelf slots reserved for heat-sensitive confectionery"
+    },
+    "CAP_DRY_SLOTS": {
+      "value": 4,
+      "unit": "SKU slots",
+      "status": "Observed_Owner_Cap",
+      "description": "Available dry ambient shelf slots reserved for packaged trial groceries/drinks"
+    },
+    "MAX_TRIAL_BUDGET_VND": {
+      "value": 3500000,
+      "unit": "VND",
+      "status": "Observed_Owner_Cap",
+      "description": "Maximum working capital allocated to the first trial wholesale batch"
+    },
+    "REORDER_CADENCE_DAYS": {
+      "value": 7,
+      "unit": "Days",
+      "status": "Observed_Workflow",
+      "description": "Weekly stock review and supplier reorder cycle"
+    },
+    "MIN_GROSS_MARGIN_PCT": {
+      "value": 0.25,
+      "unit": "Ratio",
+      "status": "Observed_Owner_Rule",
+      "description": "Minimum gross margin threshold for imported trial items (above 22.41% Oct-Nov and 23.24% 80-day store baselines)"
+    },
+    "MIN_HOLDOUT_TRIGGER_N": {
+      "value": 20,
+      "unit": "Orders",
+      "status": "Methodological_Guardrail",
+      "description": "Minimum out-of-time antecedent order count required to trust a basket rule"
+    },
+    "STAFF_HANDLING_COST_VND": {
+      "value": 0,
+      "unit": "VND/unit",
+      "status": "Observed_Payroll_Rule",
+      "description": "Extra variable cashier handling cost per unit (0 VND because full shift payroll is in fixed cost F)"
+    },
+    "TAX_PRICE_BASIS": {
+      "value": "Gross_VAT_Inclusive_VND",
+      "unit": "Basis",
+      "status": "Observed_Accounting_Rule",
+      "description": "Both retail POS prices and landed distributor quotes are evaluated in gross VAT-inclusive VND"
+    }
+  }
+}

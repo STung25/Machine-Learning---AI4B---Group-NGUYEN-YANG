@@ -1,0 +1,13 @@
+|--- sku_train_median_qty <= 16.50
+|   |--- sku_train_median_qty <= 5.75
+|   |   |--- sku_train_median_qty <= 2.25
+|   |   |   |--- value: [0.00]
+|   |   |--- sku_train_median_qty >  2.25
+|   |   |   |--- value: [3.00]
+|   |--- sku_train_median_qty >  5.75
+|   |   |--- rolling_2w_median_qty <= 11.25
+|   |   |   |--- value: [4.00]
+|   |   |--- rolling_2w_median_qty >  11.25
+|   |   |   |--- value: [11.50]
+|--- sku_train_median_qty >  16.50
+|   |--- value: [32.50]

@@ -1,0 +1,5 @@
+﻿forecaster_name,test_sku_weeks_n,actual_total_units,predicted_total_units,mae_units_per_sku_week,rmse_units_per_sku_week,global_wape_pct,stockout_sku_weeks,underforecast_units,overforecast_units,upper_bound_stockout_margin_loss_vnd,overstock_working_capital_tied_vnd
+F1_Static_Train_Mean,60,323,765,11.6,17.71,215.48,3,127,569,339473,6530196
+F2_Naive_Last_Week,60,323,338,7.78,21.25,144.58,20,226,241,595933,3117000
+F3_Rolling_2W_Median,60,323,369,6.77,17.87,125.7,13,180,226,501680,3027863
+F4_Shallow_L1_Decision_Tree,60,323,348,6.58,16.02,122.29,16,185,210,514329,1817171

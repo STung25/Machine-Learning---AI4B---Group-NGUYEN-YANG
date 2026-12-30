@@ -1,0 +1,6 @@
+﻿driver_name,driver_key,base_economic_profit_mid12_5m_vnd,econ_profit_at_minus_20pct_vnd,econ_profit_at_plus_20pct_vnd,total_swing_vnd,reopt_jaccard_minus_20pct,reopt_jaccard_plus_20pct,decision_at_minus_20pct,decision_at_plus_20pct
+Baseline Store Footfall / Gross Profit (+-20%),store_gp,5015872,-1336871,11368616,12705488,1.0,1.0,REVISE_MARGINAL_ECON,CONDITIONAL_GO_PILOT
+Owner Premises Opportunity Rent (+-20%: 10M to 15M),opp_rent,5015872,7515872,2515872,5000000,1.0,1.0,CONDITIONAL_GO_PILOT,CONDITIONAL_GO_PILOT
+New Russian SKU Wholesale Cost (+-20%),wholesale_cost,5015872,6491632,3540112,2951520,0.857,0.833,CONDITIONAL_GO_PILOT,CONDITIONAL_GO_PILOT
+New Russian SKU Weekly Trial Demand (+-20%),trial_demand,5015872,3837790,6193955,2356166,1.0,1.0,CONDITIONAL_GO_PILOT,CONDITIONAL_GO_PILOT
+Cannibalization Rate on Existing Stock (+-20%),cannib,5015872,5126075,4905670,220406,1.0,1.0,CONDITIONAL_GO_PILOT,CONDITIONAL_GO_PILOT

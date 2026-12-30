@@ -1,0 +1,5 @@
+﻿workflow_id,workflow_label,scenarios_tested,feasible_portfolios_count,feasible_rate_pct,total_cap_or_budget_violations,adverse_traps_safely_handled,mean_raw_net_cm_30d_vnd,mean_executable_net_cm_30d_vnd,mean_spoilage_loss_30d_vnd,recurring_software_api_cost_vnd
+W1_Owner_Intuition_Top_Revenue,W1: Owner Intuition (Top Headline Revenue),7,4,57.1,5,1/4,3944182,2841583,204780,0
+W2_Spreadsheet_Unit_Margin_Rule,"W2: Spreadsheet Rule (Margin >= 25%, No Shelf/MOQ/Dwell Bounds)",7,4,57.1,4,2/4,4453211,2618292,163265,0
+W3_Unconstrained_ML_Volume_Rank,W3: Unconstrained ML Volume x Margin Rank,7,5,71.4,3,3/4,4969958,3660472,0,0
+W4_Bounded_Decision_Advisor,W4: Proposed Offline Bounded Decision Advisor,7,7,100.0,0,4/4,4563775,4563775,0,0

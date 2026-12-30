@@ -1,0 +1,77 @@
+{
+  "dataset_overview": {
+    "all_rows_incl_partial": 6038,
+    "all_orders_incl_partial": 2521,
+    "all_net_revenue_incl_partial_vnd": 364951189,
+    "all_gross_profit_incl_partial_vnd": 84845545,
+    "full_operating_days_count": 80,
+    "full_days_date_range": "2026-10-09 to 2026-12-27",
+    "full_days_rows": 6031,
+    "full_days_orders": 2516,
+    "full_days_net_revenue_vnd": 364415189,
+    "full_days_cogs_vnd": 279711938,
+    "full_days_gross_profit_vnd": 84703251,
+    "full_days_gross_margin_pct": 23.24,
+    "steady_state_30d_from_80d_revenue_vnd": 136655695.88,
+    "steady_state_30d_from_80d_gross_profit_vnd": 31763719.12
+  },
+  "december_merge_audit": {
+    "dec_raw_total_rows": 1193,
+    "dec_cancelled_rows": 43,
+    "dec_in_progress_rows": 7,
+    "dec_appended_rows": 1069,
+    "dec_appended_orders": 550,
+    "dec_full_days": 27,
+    "dec_partial_days": 1,
+    "dec_partial_date": "2026-12-28",
+    "dec_cost_observed_rows": 977,
+    "dec_cost_imputed_rows": 92
+  },
+  "monthly_full_days_breakdown": {
+    "2026-10": {
+      "full_operating_days": 23,
+      "orders": 1109,
+      "net_revenue_vnd": 181094029,
+      "cogs_vnd": 144927488,
+      "gross_profit_vnd": 36166541,
+      "gross_margin_pct": 19.97,
+      "daily_avg_revenue_vnd": 7873653.43,
+      "daily_avg_gross_profit_vnd": 1572458.3,
+      "scaled_30d_revenue_vnd": 236209603.04,
+      "scaled_30d_gross_profit_vnd": 47173749.13
+    },
+    "2026-11": {
+      "full_operating_days": 30,
+      "orders": 862,
+      "net_revenue_vnd": 110509360,
+      "cogs_vnd": 81325700,
+      "gross_profit_vnd": 29183660,
+      "gross_margin_pct": 26.41,
+      "daily_avg_revenue_vnd": 3683645.33,
+      "daily_avg_gross_profit_vnd": 972788.67,
+      "scaled_30d_revenue_vnd": 110509360.0,
+      "scaled_30d_gross_profit_vnd": 29183660.0
+    },
+    "2026-12": {
+      "full_operating_days": 27,
+      "orders": 545,
+      "net_revenue_vnd": 72811800,
+      "cogs_vnd": 53458750,
+      "gross_profit_vnd": 19353050,
+      "gross_margin_pct": 26.58,
+      "daily_avg_revenue_vnd": 2696733.33,
+      "daily_avg_gross_profit_vnd": 716779.63,
+      "scaled_30d_revenue_vnd": 80902000.0,
+      "scaled_30d_gross_profit_vnd": 21503388.89
+    }
+  },
+  "fixed_cost_hurdles_30d_vnd": {
+    "cash_fixed_cost_30d_vnd": 20138261,
+    "econ_low_10m_30d_vnd": 30138261,
+    "econ_mid_12_5m_30d_vnd": 32638261,
+    "econ_high_15m_30d_vnd": 35138261,
+    "pos_software_fee_A_vnd": 0
+  },
+  "candidate_batch_total_moq_capital_vnd": 4007000,
+  "trial_budget_cap_vnd": 3500000
+}

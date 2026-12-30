@@ -1,0 +1,33 @@
+﻿scope,antecedent,consequent,train_support,train_confidence,train_lift,train_consequent_unit_gp_vnd,train_expected_cross_sell_gp_vnd,test_antecedent_orders,test_both_orders,test_confidence,test_lift,passes_n20_holdout_guardrail
+All_Orders_Category,Household & Kitchenware,Personal Care & Health,0.0884,0.4826,2.168,21541.0,10395.0,75,28,0.3733,1.9034,True
+Russian_Segment_Category,Household & Kitchenware,Personal Care & Health,0.0835,0.4661,2.2161,21541.0,10040.0,43,13,0.3023,1.9473,True
+Russian_Segment_Category,Other / General,Personal Care & Health,0.0539,0.388,1.8446,21541.0,8357.0,60,11,0.1833,1.1809,True
+All_Orders_Category,Other / General,Personal Care & Health,0.0501,0.3658,1.6433,21541.0,7879.0,84,19,0.2262,1.1532,True
+Russian_Segment_Category,Instant Food & Groceries,Personal Care & Health,0.0562,0.341,1.6214,21541.0,7346.0,62,13,0.2097,1.3506,True
+All_Orders_Category,Instant Food & Groceries,Personal Care & Health,0.0527,0.3235,1.4536,21541.0,6969.0,96,24,0.25,1.2746,True
+Russian_Segment_Category,Other / General,Instant Food & Groceries,0.0425,0.306,1.8572,19722.0,6035.0,60,10,0.1667,1.1774,True
+Russian_Segment_Category,Household & Kitchenware,Instant Food & Groceries,0.0486,0.2712,1.6459,19722.0,5348.0,43,14,0.3256,2.3001,True
+Russian_Segment_Category,Personal Care & Health,Instant Food & Groceries,0.0562,0.2671,1.6214,19722.0,5269.0,68,13,0.1912,1.3506,True
+All_Orders_Category,Other / General,Instant Food & Groceries,0.0362,0.2646,1.6239,19722.0,5218.0,84,13,0.1548,1.0027,True
+All_Orders_Category,Household & Kitchenware,Instant Food & Groceries,0.0474,0.2587,1.5878,19722.0,5102.0,75,22,0.2933,1.9006,True
+Russian_Segment_Category,Other / General,Household & Kitchenware,0.0554,0.3989,2.2261,12405.0,4949.0,60,7,0.1167,1.1884,True
+All_Orders_Category,Personal Care & Health,Household & Kitchenware,0.0884,0.3971,2.168,12405.0,4927.0,122,28,0.2295,1.9034,True
+Russian_Segment_Category,Personal Care & Health,Household & Kitchenware,0.0835,0.3971,2.2161,12405.0,4926.0,68,13,0.1912,1.9473,True
+All_Orders_Category,Personal Care & Health,Instant Food & Groceries,0.0527,0.2368,1.4536,19722.0,4671.0,122,24,0.1967,1.2746,True
+All_Orders_Category,Other / General,Household & Kitchenware,0.0495,0.3619,1.9755,12405.0,4489.0,84,11,0.131,1.086,True
+Russian_Segment_Category,Instant Food & Groceries,Household & Kitchenware,0.0486,0.2949,1.6459,12405.0,3659.0,62,14,0.2258,2.3001,True
+All_Orders_Category,Instant Food & Groceries,Household & Kitchenware,0.0474,0.2908,1.5878,12405.0,3608.0,96,22,0.2292,1.9006,True
+Russian_Segment_Category,Household & Kitchenware,Other / General,0.0554,0.3093,2.2261,11008.0,3405.0,43,7,0.1628,1.1884,True
+All_Orders_Category,Household & Kitchenware,Other / General,0.0495,0.2703,1.9755,11008.0,2976.0,75,11,0.1467,1.086,True
+Russian_Segment_Category,Instant Food & Groceries,Other / General,0.0425,0.2581,1.8572,11008.0,2841.0,62,10,0.1613,1.1774,True
+Russian_Segment_Category,Personal Care & Health,Other / General,0.0539,0.2563,1.8446,11008.0,2821.0,68,11,0.1618,1.1809,True
+All_Orders_Category,Personal Care & Health,Other / General,0.0501,0.2249,1.6433,11008.0,2475.0,122,19,0.1557,1.1532,True
+All_Orders_Category,Instant Food & Groceries,Other / General,0.0362,0.2222,1.6239,11008.0,2446.0,96,13,0.1354,1.0027,True
+All_Orders_SKU,Drink Fanta 160ml (Grape Flavor),Drink Fanta 160ml (Orange Flavor),0.0069,0.5909,50.4421,6973.0,4120.0,4,4,1.0,103.6667,False
+All_Orders_SKU,Drink Fanta 160ml (Orange Flavor),Drink Fanta 160ml (Grape Flavor),0.0069,0.5909,50.4421,6608.0,3905.0,6,4,0.6667,103.6667,False
+All_Orders_SKU,Soft Yogurt Ice Cream Mer Cheese Sugar Black,Soft Yogurt Ice Cream Mer Cheese PBT,0.0043,0.7273,52.5315,2543.0,1849.0,6,3,0.5,51.8333,False
+All_Orders_SKU,Soft Yogurt Ice Cream Mer Cheese 40g,Soft Yogurt Ice Cream Mer Cheese PBT,0.0053,0.5556,40.1282,2543.0,1413.0,4,2,0.5,51.8333,False
+All_Orders_SKU,Fruit Jelly Drink Grape Scent 100g,Fruit Jelly Drink Peach Scent 100g,0.0053,0.8333,74.5238,1667.0,1389.0,3,2,0.6667,59.2381,False
+All_Orders_SKU,Soft Yogurt Ice Cream Mer Cheese PBT,Soft Yogurt Ice Cream Mer Cheese 40g,0.0053,0.3846,40.1282,3363.0,1293.0,6,2,0.3333,51.8333,False
+All_Orders_SKU,Soft Yogurt Ice Cream Mer Cheese PBT,Soft Yogurt Ice Cream Mer Cheese Sugar Black,0.0043,0.3077,52.5315,3452.0,1062.0,6,3,0.5,51.8333,False
+All_Orders_SKU,Fruit Jelly Drink Peach Scent 100g,Fruit Jelly Drink Grape Scent 100g,0.0053,0.4762,74.5238,1667.0,794.0,7,2,0.2857,59.2381,False

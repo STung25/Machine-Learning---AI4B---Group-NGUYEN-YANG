@@ -1,0 +1,103 @@
+{
+  "complete_7d_iso_weeks": [
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50",
+    "2026-W51",
+    "2026-W52"
+  ],
+  "dropped_incomplete_iso_weeks": [
+    "2026-W41"
+  ],
+  "train_weeks": [
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49"
+  ],
+  "test_weeks": [
+    "2026-W50",
+    "2026-W51",
+    "2026-W52"
+  ],
+  "n_top20_skus_selected_on_train": 20,
+  "supervised_train_rows": 120,
+  "out_of_time_test_rows": 60,
+  "zero_sale_cells_in_train_grid": 27,
+  "zero_sale_cells_in_test_grid": 28,
+  "zero_sale_test_share_pct": 46.67,
+  "best_forecaster_by_wape": "F4_Shallow_L1_Decision_Tree",
+  "table_3a_benchmark": [
+    {
+      "forecaster_name": "F1_Static_Train_Mean",
+      "test_sku_weeks_n": 60,
+      "actual_total_units": 323,
+      "predicted_total_units": 765,
+      "mae_units_per_sku_week": 11.6,
+      "rmse_units_per_sku_week": 17.71,
+      "global_wape_pct": 215.48,
+      "stockout_sku_weeks": 3,
+      "underforecast_units": 127,
+      "overforecast_units": 569,
+      "upper_bound_stockout_margin_loss_vnd": 339473,
+      "overstock_working_capital_tied_vnd": 6530196
+    },
+    {
+      "forecaster_name": "F2_Naive_Last_Week",
+      "test_sku_weeks_n": 60,
+      "actual_total_units": 323,
+      "predicted_total_units": 338,
+      "mae_units_per_sku_week": 7.78,
+      "rmse_units_per_sku_week": 21.25,
+      "global_wape_pct": 144.58,
+      "stockout_sku_weeks": 20,
+      "underforecast_units": 226,
+      "overforecast_units": 241,
+      "upper_bound_stockout_margin_loss_vnd": 595933,
+      "overstock_working_capital_tied_vnd": 3117000
+    },
+    {
+      "forecaster_name": "F3_Rolling_2W_Median",
+      "test_sku_weeks_n": 60,
+      "actual_total_units": 323,
+      "predicted_total_units": 369,
+      "mae_units_per_sku_week": 6.77,
+      "rmse_units_per_sku_week": 17.87,
+      "global_wape_pct": 125.7,
+      "stockout_sku_weeks": 13,
+      "underforecast_units": 180,
+      "overforecast_units": 226,
+      "upper_bound_stockout_margin_loss_vnd": 501680,
+      "overstock_working_capital_tied_vnd": 3027863
+    },
+    {
+      "forecaster_name": "F4_Shallow_L1_Decision_Tree",
+      "test_sku_weeks_n": 60,
+      "actual_total_units": 323,
+      "predicted_total_units": 348,
+      "mae_units_per_sku_week": 6.58,
+      "rmse_units_per_sku_week": 16.02,
+      "global_wape_pct": 122.29,
+      "stockout_sku_weeks": 16,
+      "underforecast_units": 185,
+      "overforecast_units": 210,
+      "upper_bound_stockout_margin_loss_vnd": 514329,
+      "overstock_working_capital_tied_vnd": 1817171
+    }
+  ],
+  "tree_feature_importances": {
+    "rolling_2w_median_qty": 0.1885,
+    "sku_train_median_qty": 0.8115
+  },
+  "tree_rules_text": "|--- sku_train_median_qty <= 16.50\n|   |--- sku_train_median_qty <= 5.75\n|   |   |--- sku_train_median_qty <= 2.25\n|   |   |   |--- value: [0.00]\n|   |   |--- sku_train_median_qty >  2.25\n|   |   |   |--- value: [3.00]\n|   |--- sku_train_median_qty >  5.75\n|   |   |--- rolling_2w_median_qty <= 11.25\n|   |   |   |--- value: [4.00]\n|   |   |--- rolling_2w_median_qty >  11.25\n|   |   |   |--- value: [11.50]\n|--- sku_train_median_qty >  16.50\n|   |--- value: [32.50]\n"
+}

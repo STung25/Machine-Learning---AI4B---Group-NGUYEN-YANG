@@ -1,0 +1,3 @@
+﻿timestamp_utc,scenario_regime,trial_budget_cap_vnd,fridge_ac_dry_caps,advisor_recommendation,selected_skus,batch_capital_used_vnd,net_incremental_cm_30d_vnd,projected_store_gp_30d_vnd,owner_final_event,owner_override_applied,owner_note
+2026-12-28T11:30:00Z,80-Day Store Average,3500000,2/2/4,CONDITIONAL_GO_PILOT,NEW_001|NEW_002|NEW_003|NEW_004|NEW_005|NEW_006,3335000,5890414,37654133,launch_plan_approved,False,Approved 4-week Russian snack and dairy trial (3.335M VND); check actual POS sales before ordering batch 2.
+2026-12-28T11:35:00Z,Zero-Demand Stress Test (No-Go),3500000,2/2/4,NO_GO,NONE_NO_GO,0,0,21503389,no_go_hold_cash,False,Confirmed No-Go: 40-pack chilled curd expires in 21 days vs 56 days to sell; keep cash.

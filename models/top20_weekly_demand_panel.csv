@@ -1,0 +1,221 @@
+﻿sku,iso_week,actual_qty,product_name_en,category_en,train_unit_price_vnd,train_unit_cost_vnd,train_unit_margin_vnd,sku_train_mean_qty,sku_train_median_qty,sku_train_iqr_qty,lag_1w_qty,lag_2w_qty,rolling_2w_median_qty,lag_1w_active,is_holiday_week,split,cat_beer___alcohol,cat_ice_cream___dairy,cat_snacks___confectionery,cat_soft_drinks___energy,pred_naive_lag1,pred_rolling_2w_median,pred_shallow_tree
+4902102034494,2026-W42,5,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,,,,0,0,Train,0,0,0,1,,,
+4902102034494,2026-W43,13,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,5.0,,,1,1,Train,0,0,0,1,5.0,,
+4902102034494,2026-W44,13,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,13.0,5.0,9.0,1,0,Train,0,0,0,1,13.0,9.0,3.0
+4902102034494,2026-W45,15,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,13.0,13.0,13.0,1,0,Train,0,0,0,1,13.0,13.0,3.0
+4902102034494,2026-W46,1,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,15.0,13.0,14.0,1,0,Train,0,0,0,1,15.0,14.0,3.0
+4902102034494,2026-W47,0,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,1.0,15.0,8.0,1,1,Train,0,0,0,1,1.0,8.0,3.0
+4902102034494,2026-W48,0,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,0.0,1.0,0.5,0,0,Train,0,0,0,1,0.0,0.0,3.0
+4902102034494,2026-W49,4,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,0.0,0.0,0.0,0,0,Train,0,0,0,1,0.0,0.0,3.0
+4902102034494,2026-W50,5,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,4.0,0.0,2.0,1,0,Test,0,0,0,1,4.0,2.0,3.0
+4902102034494,2026-W51,6,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,5.0,4.0,4.5,1,0,Test,0,0,0,1,5.0,4.0,3.0
+4902102034494,2026-W52,4,Drink Fanta 160ml (Orange Flavor),Soft Drinks & Energy,19000.0,10000.0,9000.0,6.375,4.5,12.25,6.0,5.0,5.5,1,1,Test,0,0,0,1,6.0,6.0,3.0
+4902102034517,2026-W42,20,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,,,,0,0,Train,0,0,0,1,,,
+4902102034517,2026-W43,12,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,20.0,,,1,1,Train,0,0,0,1,20.0,,
+4902102034517,2026-W44,11,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,12.0,20.0,16.0,1,0,Train,0,0,0,1,12.0,16.0,12.0
+4902102034517,2026-W45,12,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,11.0,12.0,11.5,1,0,Train,0,0,0,1,11.0,12.0,12.0
+4902102034517,2026-W46,1,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,12.0,11.0,11.5,1,0,Train,0,0,0,1,12.0,12.0,12.0
+4902102034517,2026-W47,0,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,1.0,12.0,6.5,1,1,Train,0,0,0,1,1.0,6.0,4.0
+4902102034517,2026-W48,0,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,0.0,1.0,0.5,0,0,Train,0,0,0,1,0.0,0.0,4.0
+4902102034517,2026-W49,4,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,0.0,0.0,0.0,0,0,Train,0,0,0,1,0.0,0.0,4.0
+4902102034517,2026-W50,5,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,4.0,0.0,2.0,1,0,Test,0,0,0,1,4.0,2.0,4.0
+4902102034517,2026-W51,0,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,5.0,4.0,4.5,1,0,Test,0,0,0,1,5.0,4.0,4.0
+4902102034517,2026-W52,4,Drink Fanta 160ml (Grape Flavor),Soft Drinks & Energy,17100.0,10000.0,7100.0,7.5,7.5,11.25,0.0,5.0,2.5,0,1,Test,0,0,0,1,0.0,2.0,4.0
+580000057,2026-W42,11,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,,,,0,0,Train,0,1,0,0,,,
+580000057,2026-W43,8,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,11.0,,,1,1,Train,0,1,0,0,11.0,,
+580000057,2026-W44,7,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,8.0,11.0,9.5,1,0,Train,0,1,0,0,8.0,10.0,4.0
+580000057,2026-W45,3,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,7.0,8.0,7.5,1,0,Train,0,1,0,0,7.0,8.0,4.0
+580000057,2026-W46,4,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,3.0,7.0,5.0,1,0,Train,0,1,0,0,3.0,5.0,4.0
+580000057,2026-W47,7,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,4.0,3.0,3.5,1,1,Train,0,1,0,0,4.0,4.0,4.0
+580000057,2026-W48,4,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,7.0,4.0,5.5,1,0,Train,0,1,0,0,7.0,6.0,4.0
+580000057,2026-W49,6,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,4.0,7.0,5.5,1,0,Train,0,1,0,0,4.0,6.0,4.0
+580000057,2026-W50,1,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,6.0,4.0,5.0,1,0,Test,0,1,0,0,6.0,5.0,4.0
+580000057,2026-W51,5,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,1.0,6.0,3.5,1,0,Test,0,1,0,0,1.0,4.0,4.0
+580000057,2026-W52,1,Merino Kool Corn Ice Cream 50g,Ice Cream & Dairy,9000.0,6400.0,2600.0,6.25,6.5,3.25,5.0,1.0,3.0,1,1,Test,0,1,0,0,5.0,3.0,4.0
+8934588063176,2026-W42,6,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,,,,0,0,Train,0,0,0,1,,,
+8934588063176,2026-W43,17,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,6.0,,,1,1,Train,0,0,0,1,6.0,,
+8934588063176,2026-W44,14,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,17.0,6.0,11.5,1,0,Train,0,0,0,1,17.0,12.0,3.0
+8934588063176,2026-W45,13,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,14.0,17.0,15.5,1,0,Train,0,0,0,1,14.0,16.0,3.0
+8934588063176,2026-W46,3,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,13.0,14.0,13.5,1,0,Train,0,0,0,1,13.0,14.0,3.0
+8934588063176,2026-W47,3,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,3.0,13.0,8.0,1,1,Train,0,0,0,1,3.0,8.0,3.0
+8934588063176,2026-W48,3,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,3.0,3.0,3.0,1,0,Train,0,0,0,1,3.0,3.0,3.0
+8934588063176,2026-W49,2,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,3.0,3.0,3.0,1,0,Train,0,0,0,1,3.0,3.0,3.0
+8934588063176,2026-W50,0,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,2.0,3.0,2.5,1,0,Test,0,0,0,1,2.0,2.0,3.0
+8934588063176,2026-W51,1,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,0.0,2.0,1.0,0,0,Test,0,0,0,1,0.0,1.0,3.0
+8934588063176,2026-W52,0,Aquafina Water 5 L 8934588063176,Soft Drinks & Energy,33000.0,30000.0,3000.0,7.625,4.5,10.25,1.0,0.0,0.5,1,1,Test,0,0,0,1,1.0,0.0,3.0
+8934822201210,2026-W42,4,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,,,,0,0,Train,1,0,0,0,,,
+8934822201210,2026-W43,4,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,4.0,,,1,1,Train,1,0,0,0,4.0,,
+8934822201210,2026-W44,12,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,4.0,4.0,4.0,1,0,Train,1,0,0,0,4.0,4.0,3.0
+8934822201210,2026-W45,1,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,12.0,4.0,8.0,1,0,Train,1,0,0,0,12.0,8.0,3.0
+8934822201210,2026-W46,0,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,1.0,12.0,6.5,1,0,Train,1,0,0,0,1.0,6.0,3.0
+8934822201210,2026-W47,28,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,0.0,1.0,0.5,0,1,Train,1,0,0,0,0.0,0.0,3.0
+8934822201210,2026-W48,2,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,28.0,0.0,14.0,1,0,Train,1,0,0,0,28.0,14.0,3.0
+8934822201210,2026-W49,1,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,2.0,28.0,15.0,1,0,Train,1,0,0,0,2.0,15.0,3.0
+8934822201210,2026-W50,98,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,1.0,2.0,1.5,1,0,Test,1,0,0,0,1.0,2.0,3.0
+8934822201210,2026-W51,1,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,98.0,1.0,49.5,1,0,Test,1,0,0,0,98.0,50.0,3.0
+8934822201210,2026-W52,0,Heineken Silver Can 330ml,Beer & Alcohol,22000.0,18875.0,3125.0,6.5,3.0,5.0,1.0,98.0,49.5,1,1,Test,1,0,0,0,1.0,50.0,3.0
+8934822801335,2026-W42,27,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,,,,0,0,Train,1,0,0,0,,,
+8934822801335,2026-W43,31,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,27.0,,,1,1,Train,1,0,0,0,27.0,,
+8934822801335,2026-W44,43,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,31.0,27.0,29.0,1,0,Train,1,0,0,0,31.0,29.0,3.0
+8934822801335,2026-W45,3,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,43.0,31.0,37.0,1,0,Train,1,0,0,0,43.0,37.0,3.0
+8934822801335,2026-W46,5,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,3.0,43.0,23.0,1,0,Train,1,0,0,0,3.0,23.0,3.0
+8934822801335,2026-W47,2,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,5.0,3.0,4.0,1,1,Train,1,0,0,0,5.0,4.0,3.0
+8934822801335,2026-W48,0,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,2.0,5.0,3.5,1,0,Train,1,0,0,0,2.0,4.0,3.0
+8934822801335,2026-W49,1,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,0.0,2.0,1.0,0,0,Train,1,0,0,0,0.0,1.0,3.0
+8934822801335,2026-W50,0,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,1.0,0.0,0.5,1,0,Test,1,0,0,0,1.0,0.0,3.0
+8934822801335,2026-W51,0,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,0.0,1.0,0.5,0,0,Test,1,0,0,0,0.0,0.0,3.0
+8934822801335,2026-W52,0,Tiger Crystal Beer Can 330ml,Beer & Alcohol,19000.0,16375.0,2625.0,14.0,4.0,26.25,0.0,0.0,0.0,0,1,Test,1,0,0,0,0.0,0.0,3.0
+8935005800220,2026-W42,24,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,,,,0,0,Train,0,0,0,1,,,
+8935005800220,2026-W43,3,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,24.0,,,1,1,Train,0,0,0,1,24.0,,
+8935005800220,2026-W44,1,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,3.0,24.0,13.5,1,0,Train,0,0,0,1,3.0,14.0,0.0
+8935005800220,2026-W45,0,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,1.0,3.0,2.0,1,0,Train,0,0,0,1,1.0,2.0,0.0
+8935005800220,2026-W46,51,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,0.0,1.0,0.5,0,0,Train,0,0,0,1,0.0,0.0,0.0
+8935005800220,2026-W47,0,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,51.0,0.0,25.5,1,1,Train,0,0,0,1,51.0,26.0,0.0
+8935005800220,2026-W48,1,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,0.0,51.0,25.5,0,0,Train,0,0,0,1,0.0,26.0,0.0
+8935005800220,2026-W49,5,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,1.0,0.0,0.5,1,0,Train,0,0,0,1,1.0,0.0,0.0
+8935005800220,2026-W50,3,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,5.0,1.0,3.0,1,0,Test,0,0,0,1,5.0,3.0,0.0
+8935005800220,2026-W51,1,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,3.0,5.0,4.0,1,0,Test,0,0,0,1,3.0,4.0,0.0
+8935005800220,2026-W52,0,Water Lavie Mild 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,10.625,2.0,9.0,1.0,3.0,2.0,1,1,Test,0,0,0,1,1.0,2.0,0.0
+8935005801135,2026-W42,24,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,,,,0,0,Train,0,0,0,1,,,
+8935005801135,2026-W43,1,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,24.0,,,1,1,Train,0,0,0,1,24.0,,
+8935005801135,2026-W44,3,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,1.0,24.0,12.5,1,0,Train,0,0,0,1,1.0,12.0,3.0
+8935005801135,2026-W45,3,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,3.0,1.0,2.0,1,0,Train,0,0,0,1,3.0,2.0,3.0
+8935005801135,2026-W46,5,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,3.0,3.0,3.0,1,0,Train,0,0,0,1,3.0,3.0,3.0
+8935005801135,2026-W47,3,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,5.0,3.0,4.0,1,1,Train,0,0,0,1,5.0,4.0,3.0
+8935005801135,2026-W48,0,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,3.0,5.0,4.0,1,0,Train,0,0,0,1,3.0,4.0,3.0
+8935005801135,2026-W49,12,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,0.0,3.0,1.5,0,0,Train,0,0,0,1,0.0,2.0,3.0
+8935005801135,2026-W50,0,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,12.0,0.0,6.0,1,0,Test,0,0,0,1,12.0,6.0,3.0
+8935005801135,2026-W51,6,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,0.0,12.0,6.0,0,0,Test,0,0,0,1,0.0,6.0,3.0
+8935005801135,2026-W52,2,Water Lavie Original 500ml,Soft Drinks & Energy,6000.0,3125.0,2875.0,6.375,3.0,4.25,6.0,0.0,3.0,1,1,Test,0,0,0,1,6.0,3.0,3.0
+8936000443979,2026-W42,17,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,,,,0,0,Train,1,0,0,0,,,
+8936000443979,2026-W43,50,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,17.0,,,1,1,Train,1,0,0,0,17.0,,
+8936000443979,2026-W44,15,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,50.0,17.0,33.5,1,0,Train,1,0,0,0,50.0,34.0,32.0
+8936000443979,2026-W45,62,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,15.0,50.0,32.5,1,0,Train,1,0,0,0,15.0,32.0,32.0
+8936000443979,2026-W46,64,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,62.0,15.0,38.5,1,0,Train,1,0,0,0,62.0,38.0,32.0
+8936000443979,2026-W47,67,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,64.0,62.0,63.0,1,1,Train,1,0,0,0,64.0,63.0,32.0
+8936000443979,2026-W48,39,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,67.0,64.0,65.5,1,0,Train,1,0,0,0,67.0,66.0,32.0
+8936000443979,2026-W49,37,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,39.0,67.0,53.0,1,0,Train,1,0,0,0,39.0,53.0,32.0
+8936000443979,2026-W50,42,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,37.0,39.0,38.0,1,0,Test,1,0,0,0,37.0,38.0,32.0
+8936000443979,2026-W51,4,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,42.0,37.0,39.5,1,0,Test,1,0,0,0,42.0,40.0,32.0
+8936000443979,2026-W52,77,Hanoi Draft Beer Can 500ml,Beer & Alcohol,17000.0,15619.0,1381.0,43.875,44.5,30.5,4.0,42.0,23.0,1,1,Test,1,0,0,0,4.0,23.0,32.0
+8938552123040,2026-W42,0,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,,,,0,0,Train,0,0,1,0,,,
+8938552123040,2026-W43,0,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,0.0,,,0,1,Train,0,0,1,0,0.0,,
+8938552123040,2026-W44,21,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,0.0,0.0,0.0,0,0,Train,0,0,1,0,0.0,0.0,3.0
+8938552123040,2026-W45,3,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,21.0,0.0,10.5,1,0,Train,0,0,1,0,21.0,10.0,3.0
+8938552123040,2026-W46,4,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,3.0,21.0,12.0,1,0,Train,0,0,1,0,3.0,12.0,3.0
+8938552123040,2026-W47,4,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,4.0,3.0,3.5,1,1,Train,0,0,1,0,4.0,4.0,3.0
+8938552123040,2026-W48,22,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,4.0,4.0,4.0,1,0,Train,0,0,1,0,4.0,4.0,3.0
+8938552123040,2026-W49,4,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,22.0,4.0,13.0,1,0,Train,0,0,1,0,22.0,13.0,3.0
+8938552123040,2026-W50,9,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,4.0,22.0,13.0,1,0,Test,0,0,1,0,4.0,13.0,3.0
+8938552123040,2026-W51,3,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,9.0,4.0,6.5,1,0,Test,0,0,1,0,9.0,6.0,3.0
+8938552123040,2026-W52,0,Boneless Chicken Feet Alaco Sweet & Spicy 26g,Snacks & Confectionery,9900.0,6700.0,3200.0,7.25,4.0,6.0,3.0,9.0,6.0,1,1,Test,0,0,1,0,3.0,6.0,3.0
+AQUAFINA-CHAI-500,2026-W42,34,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,,,,0,0,Train,0,0,0,1,,,
+AQUAFINA-CHAI-500,2026-W43,5,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,34.0,,,1,1,Train,0,0,0,1,34.0,,
+AQUAFINA-CHAI-500,2026-W44,27,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,5.0,34.0,19.5,1,0,Train,0,0,0,1,5.0,20.0,32.0
+AQUAFINA-CHAI-500,2026-W45,11,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,27.0,5.0,16.0,1,0,Train,0,0,0,1,27.0,16.0,32.0
+AQUAFINA-CHAI-500,2026-W46,96,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,11.0,27.0,19.0,1,0,Train,0,0,0,1,11.0,19.0,32.0
+AQUAFINA-CHAI-500,2026-W47,7,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,96.0,11.0,53.5,1,1,Train,0,0,0,1,96.0,54.0,32.0
+AQUAFINA-CHAI-500,2026-W48,9,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,7.0,96.0,51.5,1,0,Train,0,0,0,1,7.0,52.0,32.0
+AQUAFINA-CHAI-500,2026-W49,28,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,9.0,7.0,8.0,1,0,Train,0,0,0,1,9.0,8.0,32.0
+AQUAFINA-CHAI-500,2026-W50,0,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,28.0,9.0,18.5,1,0,Test,0,0,0,1,28.0,18.0,32.0
+AQUAFINA-CHAI-500,2026-W51,0,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,0.0,28.0,14.0,0,0,Test,0,0,0,1,0.0,14.0,32.0
+AQUAFINA-CHAI-500,2026-W52,0,Purified Water Aquafina Bottle 500ml,Soft Drinks & Energy,6000.0,4042.0,1958.0,27.125,19.0,21.0,0.0,0.0,0.0,0,1,Test,0,0,0,1,0.0,0.0,32.0
+COCA-CHAI-390ML,2026-W42,9,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,,,,0,0,Train,0,0,0,1,,,
+COCA-CHAI-390ML,2026-W43,7,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,9.0,,,1,1,Train,0,0,0,1,9.0,,
+COCA-CHAI-390ML,2026-W44,6,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,7.0,9.0,8.0,1,0,Train,0,0,0,1,7.0,8.0,4.0
+COCA-CHAI-390ML,2026-W45,18,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,6.0,7.0,6.5,1,0,Train,0,0,0,1,6.0,6.0,4.0
+COCA-CHAI-390ML,2026-W46,13,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,18.0,6.0,12.0,1,0,Train,0,0,0,1,18.0,12.0,12.0
+COCA-CHAI-390ML,2026-W47,8,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,13.0,18.0,15.5,1,1,Train,0,0,0,1,13.0,16.0,12.0
+COCA-CHAI-390ML,2026-W48,0,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,8.0,13.0,10.5,1,0,Train,0,0,0,1,8.0,10.0,4.0
+COCA-CHAI-390ML,2026-W49,1,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,0.0,8.0,4.0,0,0,Train,0,0,0,1,0.0,4.0,4.0
+COCA-CHAI-390ML,2026-W50,0,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,1.0,0.0,0.5,1,0,Test,0,0,0,1,1.0,0.0,4.0
+COCA-CHAI-390ML,2026-W51,0,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,0.0,1.0,0.5,0,0,Test,0,0,0,1,0.0,0.0,4.0
+COCA-CHAI-390ML,2026-W52,2,Soft Drink Coca Cola Bottle 390ml,Soft Drinks & Energy,8000.0,5625.0,2375.0,7.75,7.5,5.25,0.0,0.0,0.0,0,1,Test,0,0,0,1,0.0,0.0,4.0
+DASANI-CHAI-500,2026-W42,24,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,,,,0,0,Train,0,0,0,1,,,
+DASANI-CHAI-500,2026-W43,5,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,24.0,,,1,1,Train,0,0,0,1,24.0,,
+DASANI-CHAI-500,2026-W44,5,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,5.0,24.0,14.5,1,0,Train,0,0,0,1,5.0,14.0,3.0
+DASANI-CHAI-500,2026-W45,16,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,5.0,5.0,5.0,1,0,Train,0,0,0,1,5.0,5.0,3.0
+DASANI-CHAI-500,2026-W46,8,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,16.0,5.0,10.5,1,0,Train,0,0,0,1,16.0,10.0,3.0
+DASANI-CHAI-500,2026-W47,0,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,8.0,16.0,12.0,1,1,Train,0,0,0,1,8.0,12.0,3.0
+DASANI-CHAI-500,2026-W48,2,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,0.0,8.0,4.0,0,0,Train,0,0,0,1,0.0,4.0,3.0
+DASANI-CHAI-500,2026-W49,2,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,2.0,0.0,1.0,1,0,Train,0,0,0,1,2.0,1.0,3.0
+DASANI-CHAI-500,2026-W50,1,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,2.0,2.0,2.0,1,0,Test,0,0,0,1,2.0,2.0,3.0
+DASANI-CHAI-500,2026-W51,6,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,1.0,2.0,1.5,1,0,Test,0,0,0,1,1.0,2.0,3.0
+DASANI-CHAI-500,2026-W52,0,Purified Water Dasani 500ml,Soft Drinks & Energy,5000.0,3542.0,1458.0,7.75,5.0,8.0,6.0,1.0,3.5,1,1,Test,0,0,0,1,6.0,4.0,3.0
+HEI-SILVER-LON-250,2026-W42,3,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,,,,0,0,Train,1,0,0,0,,,
+HEI-SILVER-LON-250,2026-W43,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,3.0,,,1,1,Train,1,0,0,0,3.0,,
+HEI-SILVER-LON-250,2026-W44,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,3.0,1.5,0,0,Train,1,0,0,0,0.0,2.0,0.0
+HEI-SILVER-LON-250,2026-W45,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,0.0,0.0,0,0,Train,1,0,0,0,0.0,0.0,0.0
+HEI-SILVER-LON-250,2026-W46,120,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,0.0,0.0,0,0,Train,1,0,0,0,0.0,0.0,0.0
+HEI-SILVER-LON-250,2026-W47,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,120.0,0.0,60.0,1,1,Train,1,0,0,0,120.0,60.0,0.0
+HEI-SILVER-LON-250,2026-W48,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,120.0,60.0,0,0,Train,1,0,0,0,0.0,60.0,0.0
+HEI-SILVER-LON-250,2026-W49,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,0.0,0.0,0,0,Train,1,0,0,0,0.0,0.0,0.0
+HEI-SILVER-LON-250,2026-W50,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,0.0,0.0,0,0,Test,1,0,0,0,0.0,0.0,0.0
+HEI-SILVER-LON-250,2026-W51,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,0.0,0.0,0,0,Test,1,0,0,0,0.0,0.0,0.0
+HEI-SILVER-LON-250,2026-W52,0,Heineken Silver Beer Can 250ml,Beer & Alcohol,18000.0,15042.0,2958.0,15.375,0.0,0.75,0.0,0.0,0.0,0,1,Test,1,0,0,0,0.0,0.0,0.0
+Ken bạc 330,2026-W42,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,,,,0,0,Train,1,0,0,0,,,
+Ken bạc 330,2026-W43,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,,,0,1,Train,1,0,0,0,0.0,,
+Ken bạc 330,2026-W44,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,0.0,0.0,0,0,Train,1,0,0,0,0.0,0.0,0.0
+Ken bạc 330,2026-W45,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,0.0,0.0,0,0,Train,1,0,0,0,0.0,0.0,0.0
+Ken bạc 330,2026-W46,24,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,0.0,0.0,0,0,Train,1,0,0,0,0.0,0.0,0.0
+Ken bạc 330,2026-W47,168,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,24.0,0.0,12.0,1,1,Train,1,0,0,0,24.0,12.0,0.0
+Ken bạc 330,2026-W48,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,168.0,24.0,96.0,1,0,Train,1,0,0,0,168.0,96.0,0.0
+Ken bạc 330,2026-W49,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,168.0,84.0,0,0,Train,1,0,0,0,0.0,84.0,0.0
+Ken bạc 330,2026-W50,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,0.0,0.0,0,0,Test,1,0,0,0,0.0,0.0,0.0
+Ken bạc 330,2026-W51,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,0.0,0.0,0,0,Test,1,0,0,0,0.0,0.0,0.0
+Ken bạc 330,2026-W52,0,Heineken Silver Can 330ml,Beer & Alcohol,20833.0,18875.0,1958.0,24.0,0.0,6.0,0.0,0.0,0.0,0,1,Test,1,0,0,0,0.0,0.0,0.0
+MONSTER-GREEN-355,2026-W42,17,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,,,,0,0,Train,0,0,0,1,,,
+MONSTER-GREEN-355,2026-W43,0,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,17.0,,,1,1,Train,0,0,0,1,17.0,,
+MONSTER-GREEN-355,2026-W44,9,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,0.0,17.0,8.5,0,0,Train,0,0,0,1,0.0,8.0,4.0
+MONSTER-GREEN-355,2026-W45,29,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,9.0,0.0,4.5,1,0,Train,0,0,0,1,9.0,4.0,4.0
+MONSTER-GREEN-355,2026-W46,10,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,29.0,9.0,19.0,1,0,Train,0,0,0,1,29.0,19.0,12.0
+MONSTER-GREEN-355,2026-W47,3,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,10.0,29.0,19.5,1,1,Train,0,0,0,1,10.0,20.0,12.0
+MONSTER-GREEN-355,2026-W48,7,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,3.0,10.0,6.5,1,0,Train,0,0,0,1,3.0,6.0,4.0
+MONSTER-GREEN-355,2026-W49,1,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,7.0,3.0,5.0,1,0,Train,0,0,0,1,7.0,5.0,4.0
+MONSTER-GREEN-355,2026-W50,2,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,1.0,7.0,4.0,1,0,Test,0,0,0,1,1.0,4.0,4.0
+MONSTER-GREEN-355,2026-W51,0,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,2.0,1.0,1.5,1,0,Test,0,0,0,1,2.0,2.0,4.0
+MONSTER-GREEN-355,2026-W52,1,Monster Green Blue/Green Black 355ml,Soft Drinks & Energy,27000.0,20000.0,7000.0,9.5,8.0,9.25,0.0,2.0,1.0,0,1,Test,0,0,0,1,0.0,1.0,4.0
+VIKODA-CHAI-500,2026-W42,3,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,,,,0,0,Train,0,0,0,1,,,
+VIKODA-CHAI-500,2026-W43,5,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,3.0,,,1,1,Train,0,0,0,1,3.0,,
+VIKODA-CHAI-500,2026-W44,2,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,5.0,3.0,4.0,1,0,Train,0,0,0,1,5.0,4.0,3.0
+VIKODA-CHAI-500,2026-W45,51,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,2.0,5.0,3.5,1,0,Train,0,0,0,1,2.0,4.0,3.0
+VIKODA-CHAI-500,2026-W46,3,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,51.0,2.0,26.5,1,0,Train,0,0,0,1,51.0,26.0,3.0
+VIKODA-CHAI-500,2026-W47,1,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,3.0,51.0,27.0,1,1,Train,0,0,0,1,3.0,27.0,3.0
+VIKODA-CHAI-500,2026-W48,0,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,1.0,3.0,2.0,1,0,Train,0,0,0,1,1.0,2.0,3.0
+VIKODA-CHAI-500,2026-W49,1,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,0.0,1.0,0.5,0,0,Train,0,0,0,1,0.0,0.0,3.0
+VIKODA-CHAI-500,2026-W50,0,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,1.0,0.0,0.5,1,0,Test,0,0,0,1,1.0,0.0,3.0
+VIKODA-CHAI-500,2026-W51,0,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,0.0,1.0,0.5,0,0,Test,0,0,0,1,0.0,0.0,3.0
+VIKODA-CHAI-500,2026-W52,0,Mineral Water Vikoda Bottle 500ml,Soft Drinks & Energy,6000.0,3833.0,2167.0,8.25,2.5,2.5,0.0,0.0,0.0,0,1,Test,0,0,0,1,0.0,0.0,3.0
+coca lon 320,2026-W42,12,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,,,,0,0,Train,0,0,0,1,,,
+coca lon 320,2026-W43,8,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,12.0,,,1,1,Train,0,0,0,1,12.0,,
+coca lon 320,2026-W44,17,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,8.0,12.0,10.0,1,0,Train,0,0,0,1,8.0,10.0,4.0
+coca lon 320,2026-W45,14,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,17.0,8.0,12.5,1,0,Train,0,0,0,1,17.0,12.0,12.0
+coca lon 320,2026-W46,8,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,14.0,17.0,15.5,1,0,Train,0,0,0,1,14.0,16.0,12.0
+coca lon 320,2026-W47,3,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,8.0,14.0,11.0,1,1,Train,0,0,0,1,8.0,11.0,4.0
+coca lon 320,2026-W48,1,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,3.0,8.0,5.5,1,0,Train,0,0,0,1,3.0,6.0,4.0
+coca lon 320,2026-W49,4,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,1.0,3.0,2.0,1,0,Train,0,0,0,1,1.0,2.0,4.0
+coca lon 320,2026-W50,2,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,4.0,1.0,2.5,1,0,Test,0,0,0,1,4.0,2.0,4.0
+coca lon 320,2026-W51,3,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,2.0,4.0,3.0,1,0,Test,0,0,0,1,2.0,3.0,4.0
+coca lon 320,2026-W52,5,Soft Drink Coca Cola Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,8.375,8.0,8.75,3.0,2.0,2.5,1,1,Test,0,0,0,1,3.0,2.0,4.0
+coca zero sugar,2026-W42,23,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,,,,0,0,Train,0,0,0,1,,,
+coca zero sugar,2026-W43,13,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,23.0,,,1,1,Train,0,0,0,1,23.0,,
+coca zero sugar,2026-W44,23,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,13.0,23.0,18.0,1,0,Train,0,0,0,1,13.0,18.0,12.0
+coca zero sugar,2026-W45,34,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,23.0,13.0,18.0,1,0,Train,0,0,0,1,23.0,18.0,12.0
+coca zero sugar,2026-W46,7,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,34.0,23.0,28.5,1,0,Train,0,0,0,1,34.0,28.0,12.0
+coca zero sugar,2026-W47,14,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,7.0,34.0,20.5,1,1,Train,0,0,0,1,7.0,20.0,12.0
+coca zero sugar,2026-W48,5,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,14.0,7.0,10.5,1,0,Train,0,0,0,1,14.0,10.0,4.0
+coca zero sugar,2026-W49,3,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,5.0,14.0,9.5,1,0,Train,0,0,0,1,5.0,10.0,4.0
+coca zero sugar,2026-W50,4,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,3.0,5.0,4.0,1,0,Test,0,0,0,1,3.0,4.0,4.0
+coca zero sugar,2026-W51,1,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,4.0,3.0,3.5,1,0,Test,0,0,0,1,4.0,4.0,4.0
+coca zero sugar,2026-W52,0,Soft Drink Coca Cola Zero Sugar Vanilla Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.25,13.5,16.5,1.0,4.0,2.5,1,1,Test,0,0,0,1,1.0,2.0,4.0
+coca zero sugar lon,2026-W42,17,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,,,,0,0,Train,0,0,0,1,,,
+coca zero sugar lon,2026-W43,11,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,17.0,,,1,1,Train,0,0,0,1,17.0,,
+coca zero sugar lon,2026-W44,21,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,11.0,17.0,14.0,1,0,Train,0,0,0,1,11.0,14.0,12.0
+coca zero sugar lon,2026-W45,39,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,21.0,11.0,16.0,1,0,Train,0,0,0,1,21.0,16.0,12.0
+coca zero sugar lon,2026-W46,20,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,39.0,21.0,30.0,1,0,Train,0,0,0,1,39.0,30.0,12.0
+coca zero sugar lon,2026-W47,3,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,20.0,39.0,29.5,1,1,Train,0,0,0,1,20.0,30.0,12.0
+coca zero sugar lon,2026-W48,11,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,3.0,20.0,11.5,1,0,Train,0,0,0,1,3.0,12.0,12.0
+coca zero sugar lon,2026-W49,3,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,11.0,3.0,7.0,1,0,Train,0,0,0,1,11.0,7.0,4.0
+coca zero sugar lon,2026-W50,10,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,3.0,11.0,7.0,1,0,Test,0,0,0,1,3.0,7.0,4.0
+coca zero sugar lon,2026-W51,0,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,10.0,3.0,6.5,1,0,Test,0,0,0,1,10.0,6.0,4.0
+coca zero sugar lon,2026-W52,8,Soft Drink Coca Cola Zero Sugar Can 320ml,Soft Drinks & Energy,11000.0,7900.0,3100.0,15.625,14.0,11.25,0.0,10.0,5.0,0,1,Test,0,0,0,1,0.0,5.0,4.0
