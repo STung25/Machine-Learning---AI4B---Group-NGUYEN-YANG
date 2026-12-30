@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "store_location": "Phuoc Long / VCN Phuoc Long area, Nha Trang, Khanh Hoa (ground floor of newly built apartment building)",
+    "currency": "VND",
+    "last_updated": "2026-12-01",
+    "gdpr_note": "All staff identifiers are anonymized (no personal names stored)."
+  },
+  "observed_october_2026_payroll": {
+    "evidence_status": "Observed",
+    "source": "Owner October 2026 timesheet and payroll ledger (Oct 7-8 setup + Oct 9-31 operating)",
+    "operating_days_in_oct": 23,
+    "setup_days_in_oct": 2,
+    "one_off_setup_payroll_vnd": 1269231,
+    "recurring_operating_payroll_oct_vnd": 13802152,
+    "total_oct_payroll_paid_vnd": 15071383,
+    "staff_structure_anonymized": [
+      {
+        "staff_id": "Staff_FT_01",
+        "contract_type": "Full-time (permanent rate confirmed at 5,500,000 VND / 26 shifts)",
+        "setup_days": 2,
+        "scheduled_days": 20,
+        "hourly_shifts_hours": 0,
+        "oct_total_vnd": 4653846
+      },
+      {
+        "staff_id": "Staff_FT_02",
+        "contract_type": "Full-time (permanent rate confirmed at 5,500,000 VND / 26 shifts)",
+        "setup_days": 2,
+        "scheduled_days": 20,
+        "hourly_shifts_hours": 0,
+        "oct_total_vnd": 4653846
+      },
+      {
+        "staff_id": "Staff_PT_01",
+        "contract_type": "Rotating shift (26,000 VND/hr + setup/initial daily shifts)",
+        "setup_days": 2,
+        "scheduled_days": 3,
+        "hourly_shifts_hours": 94,
+        "oct_total_vnd": 3501691
+      },
+      {
+        "staff_id": "Staff_PT_02",
+        "contract_type": "Rotating shift (26,000 VND/hr)",
+        "setup_days": 0,
+        "scheduled_days": 0,
+        "hourly_shifts_hours": 87,
+        "oct_total_vnd": 2262000
+      }
+    ]
+  },
+  "monthly_fixed_cost_scenarios_vnd": {
+    "utilities_monthly": {
+      "amount_vnd": 3000000,
+      "evidence_status": "Estimated",
+      "source": "Owner estimate (~3,000,000 VND/month for electricity and water)"
+    },
+    "steady_state_payroll_30d": {
+      "full_time_2_staff_vnd": 11000000,
+      "part_time_scaled_30_23_vnd": 6138261,
+      "total_monthly_payroll_vnd": 17138261,
+      "evidence_status": "Estimated",
+      "method": "2 FT at confirmed 5.5M/month + PT hours (181h over 23 Oct operating days) scaled 30/23 at 26,000 VND/hr"
+    },
+    "software_subscription_A": {
+      "amount_vnd": 0,
+      "evidence_status": "Observed",
+      "source": "Owner confirmation (2026-12-01): SAPO POS software fee is 0 VND/month, bundled free with the store's banking service."
+    },
+    "scenarios": {
+      "cash_oct_actual_23d_excl_setup": {
+        "rent_vnd": 0,
+        "payroll_vnd": 13802152,
+        "utilities_vnd": 3000000,
+        "total_F_vnd": 16802152,
+        "note": "Actual cash fixed outflow for 23 operating days in Oct 2026 (excludes 1,269,231 VND one-off setup)"
+      },
+      "cash_steady_state_30d": {
+        "rent_vnd": 0,
+        "payroll_vnd": 17138261,
+        "utilities_vnd": 3000000,
+        "total_F_vnd": 20138261,
+        "note": "Owner-occupied premises (0 VND cash rent); 30-day steady-state payroll + utilities"
+      },
+      "economic_low_opp_rent_10m": {
+        "opportunity_rent_vnd": 10000000,
+        "payroll_vnd": 17138261,
+        "utilities_vnd": 3000000,
+        "total_F_vnd": 30138261,
+        "note": "Includes 10M VND/month market rental opportunity cost (low-season floor)"
+      },
+      "economic_mid_opp_rent_12_5m": {
+        "opportunity_rent_vnd": 12500000,
+        "payroll_vnd": 17138261,
+        "utilities_vnd": 3000000,
+        "total_F_vnd": 32638261,
+        "note": "Includes 12.5M VND/month midpoint market rental opportunity cost"
+      },
+      "economic_high_opp_rent_15m": {
+        "opportunity_rent_vnd": 15000000,
+        "payroll_vnd": 17138261,
+        "utilities_vnd": 3000000,
+        "total_F_vnd": 35138261,
+        "note": "Includes 15M VND/month market rental opportunity cost (upper bound confirmed by owner)"
+      }
+    }
+  }
+}
